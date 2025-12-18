@@ -6,8 +6,8 @@ public class Server {
     public static void main(String[] args) {
         try {
 	  while(true){
-            ServerSocket serverSocket = new ServerSocket(5000);
-            System.out.println("Server started on port 5000");
+            ServerSocket serverSocket = new ServerSocket(PORT_NO);
+            System.out.println("Server started on port <PORT_NO>");
 
             Socket clientA = serverSocket.accept();
 	    DataInputStream disA=new DataInputStream(clientA.getInputStream()); String nameA=disA.readUTF(); 
