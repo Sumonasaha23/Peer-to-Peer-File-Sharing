@@ -10,7 +10,7 @@ public class Client {
     public static void main(String[] args) {
         try {
             Scanner sc = new Scanner(System.in);
-            Socket socket = new Socket("127.0.0.1", 5000);
+            Socket socket = new Socket("SERVER_IP", 5000);
 
             DataInputStream dis = new DataInputStream(socket.getInputStream());
             DataOutputStream dos = new DataOutputStream(socket.getOutputStream());
